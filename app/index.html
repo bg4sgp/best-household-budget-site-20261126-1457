@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearthledger — Household Budget</title>
+<meta name="description" content="Hearthledger is a household budget site: track income and spending, set category budgets, plan savings goals and bills, and see where the money goes.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231b4332'/%3E%3Cpath d='M9 23V9h3.4v5.2h7.2V9H23v14h-3.4v-5.6h-7.2V23z' fill='%23f5c04e'/%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/" aria-label="Hearthledger home">
+      <span class="brand-mark" aria-hidden="true">H</span>
+      <span class="brand-text">
+        <span class="brand-name">Hearthledger</span>
+        <span class="brand-tag">Household budget, kept simple</span>
+      </span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="#/" data-nav="overview">Overview</a>
+      <a href="#/transactions" data-nav="transactions">Transactions</a>
+      <a href="#/budgets" data-nav="budgets">Budgets</a>
+      <a href="#/goals" data-nav="goals">Goals</a>
+      <a href="#/bills" data-nav="bills">Bills</a>
+      <a href="#/insights" data-nav="insights">Insights</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap" tabindex="-1">
+  <div id="view" aria-live="polite"></div>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p><strong>Hearthledger</strong> — a household budget site that runs entirely in your browser. Your figures never leave this device.</p>
+    <p class="footer-links">
+      <a href="#/">Overview</a> · <a href="#/transactions">Transactions</a> · <a href="#/budgets">Budgets</a> ·
+      <a href="#/goals">Goals</a> · <a href="#/bills">Bills</a> · <a href="#/insights">Insights</a>
+    </p>
+    <p><button type="button" class="link-button" id="reset-data">Reset to sample household data</button></p>
+  </div>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
